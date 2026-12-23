@@ -17,10 +17,10 @@
 </div> -->
 
 ###
-<h4 align="left">Current Tech Stack</h4>
+<!-- <h4 align="left">Current Tech Stack</h4> -->
 
 <!-- <p align="left"><sub>AI-powered tools that augment my development workflow</sub></p> -->
-<div align="left">
+<!-- <div align="left">
   <img src="https://ik.imagekit.io/q4rna6net/logos/React-icon.svg_KSC3dNvwg.png" height="36" alt="react logo" />
   <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
   <img src="https://ik.imagekit.io/q4rna6net/logos/nextjs-original_YKmdPdlh8.png" height="36" alt="nextjs logo" />
@@ -34,10 +34,10 @@
   <img src="https://ik.imagekit.io/q4rna6net/logos/Tailwind_CSS_Logo.svg_aBo3Rs1rU.png" height="36" alt="tailwindcss logo" />
   <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
   <img src="https://ik.imagekit.io/q4rna6net/logos/apple-touch-icon_3EmrPphUA.png" height="36" alt="shadcn logo" />
-  <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
+  <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" /> -->
   <!-- <img src="https://ik.imagekit.io/q4rna6net/logos/material-ui-1_GUWt919qA.svg" height="36" alt="materialui logo" />
     <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" /> -->
-  <img src="https://ik.imagekit.io/q4rna6net/logos/logo-glow_WqBULP699.webp" height="36" alt="zod logo" />
+  <!-- <img src="https://ik.imagekit.io/q4rna6net/logos/logo-glow_WqBULP699.webp" height="36" alt="zod logo" />
     <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
   <img src="https://ik.imagekit.io/q4rna6net/logos/typescript_fDqKwhHW1.svg" height="36" alt="typescript logo" />
     <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
@@ -54,10 +54,10 @@
 ###
 
 ###
-<h4 align="left">Agentic AI Development Environment</h4>
+<h4 align="left">Agentic AI Development Environment</h4> -->
 
 <!-- <p align="left"><sub>AI-powered tools that augment my development workflow</sub></p> -->
-<div align="left">
+<!-- <div align="left">
   <img src="https://ik.imagekit.io/q4rna6net/logos/57279caf8af06fd8bdeb8fd23b65284d882ff0555ad85a5389b08ab50504569a_200_WkgtH3qEm.webp" height="50" alt="antigravity logo" />
   <img src="https://via.placeholder.com/8x1/00000000/00000000" width="8" height="1" />
   <img src="https://ik.imagekit.io/q4rna6net/logos/Cursor_Vector_Logo_8bAZnNKjH.png" height="50" alt="cursor logo" />
@@ -71,7 +71,7 @@
   </p>
   
 </div>
-
+ -->
 ###
 
 [![An image of @ssbarik's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/ssbarik)](https://holopin.io/@ssbarik)
